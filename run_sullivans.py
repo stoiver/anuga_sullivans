@@ -56,12 +56,12 @@ ENTIRE_CATCHMENT = True
 RAINFALL_POLYGON = Catchment_Rain_Polygon
 Outname_Ext = '_12000_'
 
-def_alg = 'DE1'
+def_alg = 'DE_ader2'
 def_manning = 0.01
 starttime = 0*3600 # time to fill up lake
 
 def_duration =  8*3600  # duration in seconds
-def_yieldstep = 30 # 5 min
+def_yieldstep = 5*60 # 5 min
 
 Start_Tide = 558.0
 RAIN_FALL = True
